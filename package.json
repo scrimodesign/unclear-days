@@ -1,0 +1,6 @@
+{
+  "scripts": {
+    "build": "node scripts/build-posts.js",
+    "start": "node scripts/serve.js"
+  }
+}

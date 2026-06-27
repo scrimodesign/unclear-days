@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>unclear days</title>
+    <meta
+      name="description"
+      content="unclear days is a foggy personal journal about feeling lost, moving slowly, and finding small rituals."
+    >
+    <link rel="preload" href="assets/sidebar-moon-walk.png" as="image">
+    <link rel="preload" href="assets/entry-wind.png" as="image">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="page-shell">
+      <aside class="sidebar" aria-label="Site menu">
+        <a class="portrait-link" href="#home" aria-label="unclear days home">
+          <img src="assets/sidebar-moon-walk.png" alt="A person walking in front of an orange moon">
+        </a>
+
+        <nav class="side-nav" aria-label="Primary navigation">
+          <a class="active" href="#home">home</a>
+          <a href="#journal">journal</a>
+          <a href="#about">about</a>
+          <a href="#things">things i use</a>
+          <a href="#music">music</a>
+          <a href="#archive">archive</a>
+          <a href="#contact">contact</a>
+        </nav>
+
+        <p class="sidebar-note">
+          writing through<br>
+          the fog.<br>
+          figuring it out,<br>
+          one day<br>
+          at a time.
+        </p>
+
+        <form class="subscribe" aria-label="Subscribe">
+          <label for="email">subscribe</label>
+          <div class="email-row">
+            <input id="email" type="email" placeholder="email address">
+            <button type="button" id="subscribe-button" aria-label="Subscribe">-&gt;</button>
+          </div>
+          <p id="subscribe-status" role="status"></p>
+        </form>
+
+        <p class="copyright">
+          © 2025 unclear days<br>
+          all rights reserved
+        </p>
+      </aside>
+
+      <main class="content">
+        <section id="home" class="page active">
+          <header class="masthead">
+            <div>
+              <h1>unclear days</h1>
+              <p>writing through the fog.</p>
+            </div>
+            <time class="date-time" datetime="2025-05-18">
+              <span id="today-date">may 18, 2025</span>
+              <span id="today-time">11:42 pm</span>
+            </time>
+          </header>
+
+          <div class="content-grid">
+            <section id="home-posts" class="journal" aria-label="Latest journal entries"></section>
+
+            <aside class="right-rail" aria-label="Extras">
+              <section class="panel">
+                <h2>things i use</h2>
+                <img src="assets/things-window.png" alt="A moonlit room with a chair by a large window">
+                <p>
+                  a few simple things that help me slow down, think clearer, and get through the day.
+                </p>
+                <a class="text-link" href="#things">see all -&gt;</a>
+              </section>
+
+              <section class="panel recent">
+                <h2>recent notes</h2>
+                <ul id="recent-posts"></ul>
+                <a class="text-link lavender" href="#archive">archive -&gt;</a>
+              </section>
+            </aside>
+          </div>
+        </section>
+
+        <section id="journal" class="page">
+          <header class="page-header">
+            <p class="kicker">journal</p>
+            <h1>all notes from the fog</h1>
+          </header>
+          <div id="journal-posts" class="journal single-column"></div>
+        </section>
+
+        <section id="about" class="page">
+          <header class="page-header narrow">
+            <p class="kicker">about</p>
+            <h1>for days that arrive without a name</h1>
+            <p>
+              unclear days is a quiet place for writing through uncertainty. It keeps small notes,
+              slow thoughts, and practical rituals close enough to find again.
+            </p>
+          </header>
+        </section>
+
+        <section id="things" class="page">
+          <header class="page-header narrow">
+            <p class="kicker">things i use</p>
+            <h1>small anchors for unclear days</h1>
+          </header>
+          <div class="things-list">
+            <article class="panel">
+              <h2>night window</h2>
+              <img src="assets/things-window.png" alt="A moonlit room with a chair by a large window">
+              <p>a quiet room, a little distance, and enough light to think without rushing.</p>
+            </article>
+            <article class="panel">
+              <h2>plain notes</h2>
+              <p>one sentence at a time. no perfect system, no elaborate reset, just something true.</p>
+            </article>
+            <article class="panel">
+              <h2>soft limits</h2>
+              <p>smaller lists, slower mornings, and fewer tabs open inside the day.</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="music" class="page">
+          <header class="page-header narrow">
+            <p class="kicker">music</p>
+            <h1>songs for walking through fog</h1>
+            <p>
+              quiet instrumentals, late-night static, and anything that gives the mind a railing
+              without asking it to explain itself.
+            </p>
+          </header>
+        </section>
+
+        <section id="archive" class="page">
+          <header class="page-header narrow">
+            <p class="kicker">archive</p>
+            <h1>recent notes</h1>
+          </header>
+          <section id="archive-posts" class="panel recent archive-list"></section>
+        </section>
+
+        <section id="contact" class="page">
+          <header class="page-header narrow">
+            <p class="kicker">contact</p>
+            <h1>send a note through the fog</h1>
+            <p>
+              For now, the best way in is the subscribe box. Leave an address there and imagine
+              the message arriving quietly, without pressure.
+            </p>
+          </header>
+        </section>
+
+        <section id="post" class="page post-page">
+          <article id="post-detail" class="post"></article>
+        </section>
+      </main>
+    </div>
+
+    <script src="posts.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
